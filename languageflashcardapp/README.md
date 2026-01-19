@@ -50,16 +50,8 @@ npm start
 Uygulama tarayıcınızda http://localhost:3000 adresinde açılacaktır.
 
 📁 Proje Yapısı
-Plaintext
-src/
-├── components/       # Quiz, WordList ve AddWord bileşenleri
-├── data/             # Başlangıç kelime seti (vocab.json)
-├── utils/            # TypeScript interface tanımları (types.ts)
-├── App.tsx           # Ana uygulama mantığı ve navigasyon
-└── App.css           # Tüm özel tasarım ve animasyonlar
-📸 Ekran Görüntüleri
-Ana Menü: Şık gradyan başlık ve etkileşimli kontrol paneli.
 
+📸 Ekran Görüntüleri
 Quiz Ekranı: İlerleme çubuğu ve minimalist soru kartı tasarımı.
 
 Kelime Koleksiyonu: Skorların ve kelimelerin kart yapısında listelendiği modern görünüm.
