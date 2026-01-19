@@ -37,7 +37,7 @@ Projeyi yerel makinenizde çalıştırmak için aşağıdaki adımları izleyebi
 Projeyi Klonlayın:
 
 Bash
-git clone https://github.com/kullaniciadi/ispanyolca-ogrenme-app.git
+git clone https://github.com/KutayMehmetOzkoc/spanishflashcardapp.git
 Bağımlılıkları Yükleyin:
 
 Bash
